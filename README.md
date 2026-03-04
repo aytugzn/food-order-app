@@ -11,12 +11,16 @@ Built as part of the course "React - The Complete Guide (incl. Next.js, Redux)"
 by Maximilian Schwarzmüller on Udemy. The backend boilerplate was provided
 by the instructor, all frontend implementation is my own work.
 
+---
+
 ### Built With
 
 - React
 - Vite
 - Node.js
 - Express.js
+
+---
 
 ### Technical Decisions
 
@@ -63,12 +67,16 @@ modal flow with a single modalType state. This keeps the
 state management clean and makes transitions between
 Cart, Checkout and Status screens straightforward.
 
+---
+
 ### What I Learned
 
 The most challenging part was figuring out the exact data structure
 the backend expected for order submissions. Working with an undocumented
 codebase and reading the source to understand the expected request body
 was a good exercise in adapting to existing code.
+
+---
 
 ### How To Run
 
@@ -116,6 +124,8 @@ npm run dev
 
 6. Open your browser and go to `http://localhost:5173`
 
+---
+
 ### Known Issues / Future Improvements
 
 **Weak email validation**
@@ -128,3 +138,10 @@ each input field. Since valid input values are preserved after a failed
 submission, the user can still see what needs to be corrected without
 losing their progress. Field-based validation was intentionally skipped
 to keep the Checkout component concise, as this is a reinforcement project.
+
+---
+
+### Live Demo
+
+- Frontend: [food-order-app.vercel.app](https://food-order-app-ashen-five.vercel.app/)
+- Backend: [food-order-backend.onrender.com](https://food-order-app-et0w.onrender.com/)
